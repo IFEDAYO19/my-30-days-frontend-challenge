@@ -1,0 +1,143 @@
+/* text styling */
+
+h1 {
+    font-size: 2.5rem;
+    text-align: center;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+h2 {
+    font-size: 1.8rem;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+nav a {
+    text-transform: uppercase;
+    font-weight: 700;
+    letter-spacing: 1px;
+    padding: 5px;
+}
+p {
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+/* section styling */
+section {
+    background-color: var(--light-background);
+    padding: 30px;
+    margin: 20px 0px;
+    border-radius: 8px;
+}
+
+/* link styling */
+a {
+    color: var(--main-color);
+    text-decoration: solid;
+    font-weight: 600;
+}
+a:hover {
+    color: var(--accent-color);
+    text-decoration: underline;
+}
+
+/* hero link */
+.hero a {
+    color: white;
+    background-color: var(--main-color);
+    padding: 10px 20px;
+    border-radius: 5px;
+    display: inline-block;
+}
+
+/* nav styling */
+nav {
+    background-color: var(--dark-text);
+    padding: 15px 20px;
+    text-align: center;
+}
+nav a {
+    color: var(--white);
+    text-decoration: solid;
+    margin: 0 15px;
+    font-size: 0.9rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+nav a:hover {
+    color: var(--accent-color);
+}
+
+/* footer styling */
+footer {
+    background-color: var(--dark-text);
+    color: var(--white);
+    text-align: center;
+    padding: 25px;
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+}
+
+
+
+
+/* background styling */
+.header {
+    background-color: var(--main-color);
+    color: var(--white);
+}
+.section {
+    background-color: var(--light-background);
+    padding: 20px;
+}
+.footer {
+    background-color: var(--dark-text);
+    color: var(--white);
+}
+
+hero {
+    background-image: linear-gradient(
+        rgba(0, 0, 0, 0.5)
+        rgba(0, 0, 0, 0.5)
+    ), url('https://images.unsplash.com/phpto-1498050108023-c5249f4d085');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    padding: 100px 20px;
+    text-align: center;
+}
+
+.hero a {
+    color: white;
+    font-weight: 700;
+}
+
+/*day-12 website colors */
+
+:root {
+    --main-color: #0f766e;
+    --accent-color: #f59e0b;
+    --dark-text: #000000;
+    --light-background: #f1f5f9;
+    --white: #ffffff;
+}
+
+/* different color formats*/
+.header {
+    background-color: rgb(15, 118, 110);
+}
+.footer {
+    background-color: hsl(215, 28%, 17%);
+}
+
+/* typography */
+body {
+    font-family: 'roboto', sans-serif;
+    font-size: 1rem;
+    line-height: 1.6;
+}
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'poppins' sans-serif;
+    font-weight: 700;
+}
