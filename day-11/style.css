@@ -1,0 +1,44 @@
+/*Three rules targeting the same heading*/
+h1 {
+    color: blue;
+}
+
+.heading {
+    color: green;
+}
+
+#title {
+    color: red;
+}
+
+/*Two rules with equal specificty*/
+.heading {
+    color: purple;
+}
+
+.heading {
+    color: brown;
+}
+
+/*Inheritance*/
+body {
+    color: navy;
+    font-family: Arial, Helvetica, sans-serif;
+    border: 2px solid black;
+}
+
+/*Box styling*/
+.box {
+    padding: 20px;
+    margin: 20px;
+}
+
+
+/*Specificity Scores
+element | h1 =0,0,0,1
+class | .heading =0,0,1,0
+ID | #title =0,1,0,0
+body =0,0,0,2
+.box =0,0,1,1
+inline style | style="" =1,0,0,0
+*/
