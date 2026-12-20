@@ -1,0 +1,111 @@
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f4f4;
+    color: #222;
+}
+
+header {
+    background-color: #0f766e;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+/*Sticky Navbar*/
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background-color: #115e59;
+    padding: 18px;
+    text-align: center;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: solid;
+    margin: 0 15px;
+}
+
+/*Tall Sections*/
+section {
+    min-height: 450px;
+    padding: 40px 25px;
+    margin: 20px;
+    background-color: white;
+    border-radius: 10px;
+}
+
+/*Relative Positioning*/
+.practice-box {
+    position: relative;
+    top: 20px;
+    left: 30ox;
+    background-color: #0f766e;
+    color: white;
+    padding: 25px;
+    width: 200px;
+}
+
+/*Absolute Positioning*/
+.card {
+    position: relative;
+    background-color: #e0f2f2;
+    padding: 40px 20px;
+    width: 300px;
+    border-radius: 10px;
+}
+.badge {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background-color: orange;
+    color: white;
+    padding: 4px 12px;
+    border-radius: 5px;
+}
+
+/*Z-index Practice*/
+.overlap-box {
+    position: relative;
+    height: 180px;
+}
+.box-one {
+    position: absolute;
+    top: 10px;
+    left: 20px;
+    z-index: 1;
+    background-color: tomato;
+    padding: 40px;
+}
+.box-two {
+    position: absolute;
+    top: 50px;
+    left: 100px;
+    z-index: 2;
+    background-color: royalblue;
+    color: white;
+    padding: 40px;
+}
+
+/*Fixed Bact-to-top Button*/
+.back-to-top {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 200;
+    background-color: #0f766e;
+    color: white;
+    padding: 12px 18px;
+    border-radius: 25px;
+    text-decoration: none;
+}
