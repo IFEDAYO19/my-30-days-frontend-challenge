@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day 25 - JavaScript Events and Form Handling</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <h1>JavaScript DOM events</h1>
+
+    <section>
+        <h2>Counter App</h2>
+
+        <h3 id="display">0</h3>
+
+        <button id="addButton">Add</button>
+        <button id="subtractButton">Subtract</button>
+        <button id="resetButton">Reset</button>
+    </section>
+
+    <section>
+        <h2>Live Name Preview</h2>
+
+        <input type="text" placeholder="Enter your name" id="namePreviewInput">
+        <p id="greeting"></p>
+    </section>
+
+    <section>
+        <h2>Sign-Up Form</h2>
+        <form id="signupForm">
+            <label for="signupName">Name:</label>
+            <input type="text" id="signupName" placeholder="Enter your name">
+
+            <label for="signupEmail">Email:</label>
+            <input type="text" id="signupEmail" placeholder="Enter your Email">
+
+            <button type="submit">Sign Up</button>
+        </form>
+        <p id="formMessage"></p>
+    </section>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
