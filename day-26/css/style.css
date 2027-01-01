@@ -1,0 +1,155 @@
+/* General styling */
+*{
+box-sizing: border-box;
+margin: 0;
+padding: 0;
+}
+body {
+font-family: Arial, sans-serif;
+background-color: #c5e6e7;
+min-height: 100vh;
+display: flex;
+justify-content: center;
+align-items: center;
+padding: 25px;
+}
+/* Main container */
+.container {
+width: 100%;
+max-width: 750px;
+}
+h1 {
+text-align: center;
+color: #00494d;
+letter-spacing: 10px;
+font-size: 24px;
+margin-bottom: 30px;
+}
+/* Calculator layout */
+.calculator {
+display: grid;
+grid-template-columns: 1fr 1fr;
+gap: 25px;
+background-color: teal;
+padding: 25px;
+border-radius: 20px;
+}
+
+/* Input section */
+.inputs {
+padding: 10px;
+}
+label {
+display: block;
+color: black;
+font-size: 14px;
+margin-bottom: 10px;
+font-weight: bold;
+}
+input {
+width: 100%;
+padding: 13px;
+border: none;
+border-radius: 6px;
+background-color: #f0f7f7;
+font-size: 16px;
+margin-bottom: 25px;
+}
+input:focus {
+outline: 2px solid #26c2ad;
+}
+/* Tip buttons */
+.tip-buttons {
+display: grid;
+grid-template-columns: repeat(2, 1fr);
+gap: 10px;
+margin-bottom: 25px;
+}
+.tip-buttons button {
+background-color: #00494d;
+color: white;
+border: none;
+padding: 12px;
+border-radius: 5px;
+font-size: 16px;
+font-weight: bold;
+cursor: pointer;
+}
+.tip-buttons button:hover,
+.tip-buttons button.active {
+background-color: #26c2ad;
+color: #00494d;
+}
+#custom-btn {
+background-color: #f0f7f7;
+color: ;
+}
+/* Results panel */
+.results {
+background-color: #00494d;
+padding: 25px;
+border-radius: 12px;
+display: flex;
+flex-direction: column;
+min-height: 310px;
+}
+.result-item {
+display: flex;
+justify-content: space-between;
+align-items: center;
+gap: 10px;
+margin-bottom: 35px;
+}
+.result-item span {
+color: white;
+font-size: 13px;
+}
+.result-item p {
+color: #26c2ad;
+font-size: 24px;
+font-weight: bold;
+}
+#total-result {
+color: #26c2ad;
+font-size: 13px;
+margin-bottom: 15px;
+}
+#error-message {
+color: #ffb4ab;
+font-size: 13px;
+margin-bottom: 10px;
+}
+/* Reset button */
+#reset-btn {
+margin-top: auto;
+padding: 13px;
+background-color: #26c2ad;
+color: #00494d;
+border: none;
+border-radius: 5px;
+font-weight: bold;
+cursor: pointer;
+}
+#reset-btn:hover {
+background-color: #9fe8df;
+}
+/* Mobile responsiveness */
+@media (max-width: 600px) {
+body {
+padding: 20px;
+}
+.calculator {
+    grid-template-columns: 1fr;
+    gap: 15px;
+    padding: 18px;
+}
+
+.results-panel {
+    min-height: 280px;
+}
+
+h1 {
+    font-size: 22px;
+}
+}
+
